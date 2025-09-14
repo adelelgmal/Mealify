@@ -1,0 +1,498 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+::selection {
+  background-color: rgba(255, 0, 0, 0.479);
+}
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: fixed;
+  background-color: white;
+  z-index: 999;
+}
+
+.nav ul {
+  display: none;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav ul li a.active {
+  color: black;
+}
+
+.nav ul li a.active::after {
+  width: 100%;
+}
+.nav ul li a::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: red;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  transition: width 0.4s;
+}
+.nav ul li a:hover::after {
+  width: 100%;
+}
+.nav ul li a:hover {
+  color: black;
+}
+
+.nav a {
+  text-decoration: none;
+  color: gray;
+  transition: 0.1s;
+  position: relative;
+  transition: color 0.4s;
+}
+.nav h3 {
+  font-size: 30px;
+  color: black;
+}
+.nav h3::after{
+  content: ".";
+  color: red;
+
+}
+
+.Healthy {
+  background-color: #eee;
+  box-shadow: 0px 0px 20px 2px #aaaaaa7d;
+}
+.Healthy1 {
+  width: 90%;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: column;
+  padding-block: 80px;
+  gap: 20px;
+}
+.Healthy2 h2 {
+  font-family: "Amatic SC", sans-serif;
+  font-size: 50px;
+}
+.Healthy2 p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.Healthy2 {
+  width: 100%;
+  padding: 30px;
+}
+.heal1 {
+  order: 2;
+}
+.heal2 img {
+  order: 1;
+  border-radius: 50%;
+  box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.683);
+}
+.heal2:hover {
+  animation: adel 0.4s infinite ease-in;
+}
+
+@keyframes adel {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
+  }
+  10% {
+    transform: translate(-1px, -2px) rotate(-1deg);
+  }
+  20% {
+    transform: translate(-3px, 0px) rotate(1deg);
+  }
+  30% {
+    transform: translate(3px, 2px) rotate(0deg);
+  }
+  40% {
+    transform: translate(1px, -1px) rotate(1deg);
+  }
+  50% {
+    transform: translate(-1px, 2px) rotate(-1deg);
+  }
+  60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+  }
+  70% {
+    transform: translate(3px, 1px) rotate(-1deg);
+  }
+  80% {
+    transform: translate(-1px, -1px) rotate(1deg);
+  }
+  90% {
+    transform: translate(1px, 2px) rotate(0deg);
+  }
+  100% {
+    transform: translate(1px, -2px) rotate(-1deg);
+  }
+}
+
+.Healthy1 button {
+  background-color: rgb(143, 10, 10);
+  padding: 10px;
+  border: 0;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  color: white;
+}
+.Healthy1 button:hover {
+  background-color: red;
+}
+.play {
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-image: linear-gradient(to right, red 0 50%, transparent 50% 100%);
+  margin-right: 5px;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+}
+.Healthy1 a i {
+  font-size: 20px;
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 50%;
+  margin: 15px;
+}
+.Healthy1 a:hover {
+  color: red;
+}
+.btn button:hover {
+  color: white;
+}
+.btn a:hover {
+  color: red;
+}
+.btn a:hover i {
+  color: red;
+}
+
+.Healthy1 a {
+  text-decoration: none;
+  color: black;
+}
+
+.Healthy4 {
+  padding: 10px;
+}
+.Healthy2 img {
+  width: 100%;
+}
+
+.Chefs {
+  padding: 20px;
+}
+.Chefs1 {
+  width: 80%;
+  margin-inline: auto;
+}
+.Chefs2 {
+  text-align: center;
+  padding: 50px;
+  font-size: 25px;
+  font-family: "Amatic SC", sans-serif;
+  font-size: 50px;
+}
+.Chefs2 p span {
+  color: red;
+}
+.Chefs2 h2 {
+  font-size: 20px;
+}
+
+.Chefs4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.Chef {
+  width: 100%;
+  text-align: center;
+  background-color: whitesmoke;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.5s;
+  box-shadow: 0px 0px 20px 1px #aaaaaa7d;
+}
+.Chef img {
+  width: 100%;
+}
+.Chefs6 {
+  padding: 20px;
+}
+.Chefs5 {
+  position: relative;
+}
+.che {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  left: 110%;
+  top: 50px;
+  border-radius: 20px;
+  transition: left 0.5s;
+  transition-delay: 0.5s;
+}
+.Chefs5:hover .che {
+  left: 65%;
+}
+
+.Chef:hover {
+  transform: scale(1.1);
+}
+
+.che ul {
+  list-style: none;
+}
+.che ul li {
+  background-color: #eeeeee7a;
+}
+.che ul li i {
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+/**/
+.Gallery {
+  background-color: #eee;
+}
+.Gallery1 {
+  width: 80%;
+  margin-inline: auto;
+  padding: 20px;
+}
+.Gallery2 {
+  text-align: center;
+  padding: 25px;
+  font-family: "Amatic SC", sans-serif;
+  font-size: 40px;
+}
+.Gallery2 h3 {
+  font-size: 20px;
+}
+.Gallery2 p span {
+  color: red;
+}
+
+.Galary3 {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.Galary3 img {
+  width: 100%;
+}
+.Galary3 > div {
+  width: 100%;
+}
+
+.mee {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  overflow: hidden;
+  border: 5px solid white;
+}
+.me {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 100%;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.708);
+  text-align: center;
+  align-self: center;
+  color: #eee;
+  transition: top 0.4s;
+  align-content: center;
+  z-index: 50;
+}
+
+.mee:hover .me {
+  top: 0;
+}
+
+.mee:hover img {
+  transform: scale(1.1);
+}
+.mee img {
+  transition: transform 0.5s;
+}
+
+.Contact1 {
+  width: 80%;
+  margin-inline: auto;
+}
+.Contact2 {
+  text-align: center;
+  padding: 20px;
+  font-family: "Amatic SC", sans-serif;
+  font-size: 35px;
+}
+.Contact2 h3 {
+  font-size: 20px;
+}
+.Contact2 p span {
+  color: red;
+}
+.Contact3 iframe {
+  width: 100%;
+  height: 500px;
+}
+.Conteac {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.Conteac0 {
+  background-color: #eee;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.formus1 {
+  padding: 20px;
+}
+
+.formus {
+  width: 100%;
+  background-color: white;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  box-shadow: 8px 8px 20px 1px #aaaaaa7d;
+}
+.formus > div {
+  width: 100%;
+}
+.formus input {
+  width: 98%;
+  padding: 10px;
+  outline: 0;
+}
+
+.formus textarea {
+  width: 98%;
+  height: 120px;
+  padding: 10px;
+  outline: 0;
+}
+.formus > div.w-50 {
+  width: 100%;
+}
+.bt11 {
+  background-color: red;
+  border: 0;
+  padding: 20px;
+  border-radius: 30px;
+  color: white;
+  margin-inline: auto;
+}
+
+.bt11:hover {
+  background-color: rgba(255, 0, 0, 0.587);
+}
+
+.formus input:focus,
+.formus textarea:focus,
+.Subject:focus {
+  border-color: red;
+}
+
+/**/
+
+.Newsletter {
+  background-image: url(../imgs/textured-metal-.jpg);
+  background-size: cover;
+}
+.Newsletter1 {
+  width: 85%;
+  margin-inline: auto;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+}
+.Newsletter2 {
+  width: 100%;
+  padding: 25px;
+}
+.ccc {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.ccc img {
+  width: 50px;
+}
+.SSS {
+  text-align: center;
+}
+.iii a i {
+  padding: 20px;
+  font-size: 30px;
+  color: white;
+}
+.allow input {
+  width: 100%;
+  height: 40px;
+  outline: none;
+}
+.allow button {
+  background-color: red;
+  border: 0;
+  padding: 10px;
+  color: white;
+  width: 100%;
+}
+.allow1 {
+  display: flex;
+  gap: 70px;
+}
+
+.allow1 ul {
+  list-style: none;
+  padding: 10px;
+}
+.allow1 ul li {
+  padding: 10px;
+}
+
+.all i {
+  color: red;
+  padding: 5px;
+}

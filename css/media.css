@@ -1,0 +1,97 @@
+@media (min-width: 768px) {
+  .nav {
+    padding-inline: 70px;
+  }
+  .Healthy2 {
+    text-align: center;
+  }
+  .btn {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  .allow input {
+    width: 70%;
+  }
+  .allow button {
+    width: 29%;
+  }
+}
+
+@media (min-width: 992px) {
+  .Chef {
+    width: calc((50% - 20px));
+  }
+  .Galary3 > div {
+    width: calc((50% - 7px));
+  }
+  .Galary3 {
+    height: 1700px;
+  }
+  .Conteac0 {
+    width: calc((50% - 10px));
+  }
+  .formus > div.w-50 {
+    width: calc((50% - 17px));
+  }
+  .new1 {
+    order: 1;
+    width: calc((50% - 17px));
+  }
+  .new2 {
+    order: 3;
+  }
+  .new3 {
+    order: 2;
+    width: calc((50% - 17px));
+  }
+}
+
+@media (min-width: 1200px) {
+  .nav ul {
+    display: flex;
+  }
+  .dol {
+    display: none;
+  }
+  .Healthy2 {
+    width: calc(50% - 10px);
+    text-align: start;
+  }
+  .btn {
+    justify-content: start;
+  }
+  .Healthy1 {
+    flex-direction: row;
+  }
+  .heal1 {
+    order: 1;
+  }
+  .heal2 {
+    order: 2;
+  }
+  .Chef {
+    width: calc((33% - 20px));
+  }
+  .Galary3 > div {
+    width: calc((33% - 7px));
+  }
+  .Galary3 {
+    height: 1200px;
+  }
+  .new1 {
+    order: 1;
+    width: calc((25% - 17px));
+  }
+  .new2 {
+    order: 2;
+    width: calc((50% - 17px));
+  }
+  .new3 {
+    order: 3;
+    width: calc((25% - 17px));
+  }
+  .iii a i {
+    font-size: 20px;
+  }
+}
